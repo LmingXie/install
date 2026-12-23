@@ -1,8 +1,8 @@
 {
   "platform": "android",
   "version": "0.1.5",
-  "versionCode": 106,
-  "publishedAt": "2026-12-23T03:44:13.017Z",
+  "tag": "android-v0.1.5",
+  "publishedAt": "2026-12-23T03:44:04Z",
   "fileName": "CockpitX-0.1.5-release.apk",
   "size": 6287772,
   "sha256": "37abf42af47e1683406c7a4b409117b276da343a8f8a289ad56059ee846f32f0",
