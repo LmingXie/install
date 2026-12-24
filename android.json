@@ -1,12 +1,12 @@
 {
   "platform": "android",
-  "version": "0.2.3",
-  "tag": "android-v0.2.3",
-  "publishedAt": "2026-12-24T05:28:50Z",
-  "fileName": "CockpitX-0.2.3-release.apk",
-  "size": 2669824,
-  "sha256": "338f41935772b30c59f385bf5d33075e068183d22415f52181ccd05cbf0bfdda",
-  "downloadUrl": "https://github.com/LmingXie/install/releases/download/android-v0.2.3/CockpitX-0.2.3-release.apk",
-  "releaseUrl": "https://github.com/LmingXie/install/releases/tag/android-v0.2.3",
-  "notes": "## 更新内容\n\n- 优化：奖励与 ETF 图表支持查看具体数值 [publish android]\n- 修正：CoinGlass 新加密与 AAVE 存款 APY 口径\n- 升级：CI 自动递增版本号 [skip ci]\n- 优化：AAVE 收益追踪奖励口径与收益展示 [publish android]\n- 同步：Android 版本对齐已发布 0.2.1 [deps-only]\n- 升级：P1 TypeScript 5.9.3 与 cross-env 10 [deps-only]\n- 同步：Capacitor 9 生成的 Gradle 配置 [deps-only]\n- 升级：批次C Capacitor 9.2.1 与 Cordova 层清理 [deps-only]\n- 升级：批次B Mantine 9.9.1 与 React 19.3.1 [deps-only]\n- 升级：批次A 低风险依赖 minor/patch 更新 [deps-only]\n- 修正：AGP 9 使用 proguard-android-optimize [publish android]\n- 修正：AGP 9 新 DSL 迁移与生成配置适配 [publish android]\n- 升级：Gradle 9.9.4 与 AGP 9.5.3 [publish android]\n- 修正：CI gradlew 执行权限与调用方式\n- 新增：AAVE 日均收益估算\n- 新增：AAVE 奖励奖励与播报稳定修复\n\n## 安装包\n\n| 项 | 值 |\n| --- | --- |\n| 版本 | 0.2.3（versionCode 204） |\n| 文件 | CockpitX-0.2.3-release.apk |\n| SHA-256 | 338f41935772b30c59f385bf5d33075e068183d22415f52181ccd05cbf0bfdda |\n| 最低系统 | Android 8.0（API 26） |\n| 更新通道 | Android 独立发布（tag android-v*），与 Chrome 扩展互不影响 |\n| 安装提示 | 首次安装需允许「安装未知来源应用」；覆盖升级请使用官方包（同一发布证书） |\n\n> 本仓库只用于安装包下载与版本更新，不提供源码。"
+  "version": "0.2.4",
+  "tag": "android-v0.2.4",
+  "publishedAt": "2026-12-24T06:19:19Z",
+  "fileName": "CockpitX-0.2.4-release.apk",
+  "size": 2671436,
+  "sha256": "b0436d31639fff6ffa153bce3bccf7f10a97b0b313f6c0cb4e971bd5bfe52e42",
+  "downloadUrl": "https://github.com/LmingXie/install/releases/download/android-v0.2.4/CockpitX-0.2.4-release.apk",
+  "releaseUrl": "https://github.com/LmingXie/install/releases/tag/android-v0.2.4",
+  "notes": "## 更新内容\n\n- 修正：综合年化改用资金加权口径 [publish android]\n- 升级：CI 自动递增版本号 [skip ci]\n- 优化：奖励与 ETF 图表支持查看具体数值 [publish android]\n- 修正：CoinGlass 新加密与 AAVE 存款 APY 口径\n- 优化：AAVE 收益追踪奖励口径与收益展示 [publish android]\n- 同步：Android 版本对齐已发布 0.2.1 [deps-only]\n- 升级：P1 TypeScript 5.9.3 与 cross-env 10 [deps-only]\n- 同步：Capacitor 9 生成的 Gradle 配置 [deps-only]\n- 升级：批次C Capacitor 9.2.1 与 Cordova 层清理 [deps-only]\n- 升级：批次B Mantine 9.9.1 与 React 19.3.1 [deps-only]\n- 升级：批次A 低风险依赖 minor/patch 更新 [deps-only]\n- 修正：AGP 9 使用 proguard-android-optimize [publish android]\n- 修正：AGP 9 新 DSL 迁移与生成配置适配 [publish android]\n- 升级：Gradle 9.9.4 与 AGP 9.5.3 [publish android]\n- 修正：CI gradlew 执行权限与调用方式\n\n## 安装包\n\n| 项 | 值 |\n| --- | --- |\n| 版本 | 0.2.4（versionCode 205） |\n| 文件 | CockpitX-0.2.4-release.apk |\n| SHA-256 | b0436d31639fff6ffa153bce3bccf7f10a97b0b313f6c0cb4e971bd5bfe52e42 |\n| 最低系统 | Android 8.0（API 26） |\n| 更新通道 | Android 独立发布（tag android-v*），与 Chrome 扩展互不影响 |\n| 安装提示 | 首次安装需允许「安装未知来源应用」；覆盖升级请使用官方包（同一发布证书） |\n\n> 本仓库只用于安装包下载与版本更新，不提供源码。"
 }
