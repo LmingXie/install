@@ -1,12 +1,12 @@
 {
   "platform": "ext",
-  "version": "2.2.9",
-  "tag": "ext-v2.2.9",
-  "publishedAt": "2026-12-24T10:12:34Z",
-  "fileName": "XCockpit-2.2.9.zip",
-  "size": 2123687,
-  "sha256": "932a7ec1ef79739242ce05bb4b9e5ed694318c1b4b14deacbb109ac86e4910a4",
-  "downloadUrl": "https://github.com/LmingXie/install/releases/download/ext-v2.2.9/XCockpit-2.2.9.zip",
-  "releaseUrl": "https://github.com/LmingXie/install/releases/tag/ext-v2.2.9",
-  "notes": "## 更新内容\n\n- 优化：popup 默认高度调整为 600px [publish extension]\n- 优化：恐惧贪婪垂直布局与维度联动 [publish extension]\n- 修正：迷你仪表盘指针与点击不跳官网 [publish extension]\n- 修正：tabs.query 不支持 chrome:// 模式报错 [publish extension]\n- 优化：恐惧贪婪默认1年高亮与 ETF 官网悬浮详情 [publish extension]\n- 修正：下载即打开扩展管理页并调整 popup 高度 [publish extension]\n- 优化：恐惧贪婪迷你左右布局与官网统计口径 [publish extension]\n- 新增：迷你恐惧贪婪仪表盘 [publish extension]\n- 修正：popup 固定 360x516 尺寸避免子页窗口变化 [publish extension]\n- 新增：扩展恐惧贪婪历史双轴图与 dataZoom 交互 [publish extension]\n- 优化：下载完成自动打开扩展管理页与链接图标不换行 [publish extension]\n- 优化：市场页链接加粗、图标不换行与文案精简 [publish extension]\n- 优化：跳转与展开类按钮统一为链接形式 [publish extension]\n- 新增：固定扩展 ID 与持久化更新提示、一键下载引导 [publish extension]\n- 优化：ETF 图表默认展示与扩展懒加载、popup 宽度收紧 [publish both]\n- 新增：本机一键下载校验并覆盖扩展更新 [deps-only]\n- 整理：发布术语统一为多平台/跨平台，workflow both 调整为 all [deps-only]\n- 新增：扩展内检查更新提示 [publish extension]\n- 优化：popup 统一窗口宽度与按钮尺寸 [publish extension]\n- 新增：原地更新脚本与全量配置加密备份 [publish extension]\n\n## 安装包\n\n| 项 | 值 |\n| --- | --- |\n| 版本 | 2.2.9 |\n| 文件 | XCockpit-2.2.9.zip |\n| SHA-256 | 932a7ec1ef79739242ce05bb4b9e5ed694318c1b4b14deacbb109ac86e4910a4 |\n| 安装方式 | 解压后在 chrome://extensions 开启开发者模式，选择「加载已解压的扩展程序」 |\n| 更新通道 | 扩展独立发布（tag ext-v*），与 Android 版本互不影响 |\n\n> 本仓库只用于安装包下载与版本更新，不提供源码。"
+  "version": "2.2.10",
+  "tag": "ext-v2.2.10",
+  "publishedAt": "2026-12-24T10:17:37Z",
+  "fileName": "XCockpit-2.2.10.zip",
+  "size": 2123711,
+  "sha256": "7de53d38b33037b777d40af3be23dc1ba2987d7e89c1199b5684218887f857a9",
+  "downloadUrl": "https://github.com/LmingXie/install/releases/download/ext-v2.2.10/XCockpit-2.2.10.zip",
+  "releaseUrl": "https://github.com/LmingXie/install/releases/tag/ext-v2.2.10",
+  "notes": "## 更新内容\n\n- 优化：ETF tooltip 两位小数与分项展示 [publish extension]\n- 优化：popup 默认高度调整为 600px [publish extension]\n- 优化：恐惧贪婪垂直布局与维度联动 [publish extension]\n- 修正：迷你仪表盘指针与点击不跳官网 [publish extension]\n- 修正：tabs.query 不支持 chrome:// 模式报错 [publish extension]\n- 优化：恐惧贪婪默认1年高亮与 ETF 官网悬浮详情 [publish extension]\n- 修正：下载即打开扩展管理页并调整 popup 高度 [publish extension]\n- 优化：恐惧贪婪迷你左右布局与官网统计口径 [publish extension]\n- 新增：迷你恐惧贪婪仪表盘 [publish extension]\n- 修正：popup 固定 360x516 尺寸避免子页窗口变化 [publish extension]\n- 新增：扩展恐惧贪婪历史双轴图与 dataZoom 交互 [publish extension]\n- 优化：下载完成自动打开扩展管理页与链接图标不换行 [publish extension]\n- 优化：市场页链接加粗、图标不换行与文案精简 [publish extension]\n- 优化：跳转与展开类按钮统一为链接形式 [publish extension]\n- 新增：固定扩展 ID 与持久化更新提示、一键下载引导 [publish extension]\n- 优化：ETF 图表默认展示与扩展懒加载、popup 宽度收紧 [publish both]\n- 新增：本机一键下载校验并覆盖扩展更新 [deps-only]\n- 整理：发布术语统一为多平台/跨平台，workflow both 调整为 all [deps-only]\n- 新增：扩展内检查更新提示 [publish extension]\n- 优化：popup 统一窗口宽度与按钮尺寸 [publish extension]\n\n## 安装包\n\n| 项 | 值 |\n| --- | --- |\n| 版本 | 2.2.10 |\n| 文件 | XCockpit-2.2.10.zip |\n| SHA-256 | 7de53d38b33037b777d40af3be23dc1ba2987d7e89c1199b5684218887f857a9 |\n| 安装方式 | 解压后在 chrome://extensions 开启开发者模式，选择「加载已解压的扩展程序」 |\n| 更新通道 | 扩展独立发布（tag ext-v*），与 Android 版本互不影响 |\n\n> 本仓库只用于安装包下载与版本更新，不提供源码。"
 }
