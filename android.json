@@ -1,12 +1,12 @@
 {
   "platform": "android",
-  "version": "0.1.18",
-  "tag": "android-v0.1.18",
-  "publishedAt": "2026-12-24T03:26:59Z",
-  "fileName": "CockpitX-0.1.18-release.apk",
+  "version": "0.1.19",
+  "tag": "android-v0.1.19",
+  "publishedAt": "2026-12-24T03:36:35Z",
+  "fileName": "CockpitX-0.1.19-release.apk",
   "size": 2816982,
-  "sha256": "ab00f21a9fc0f19e92e84b854811ca920c72713c2f85156683191e31d84740af",
-  "downloadUrl": "https://github.com/LmingXie/install/releases/download/android-v0.1.18/CockpitX-0.1.18-release.apk",
-  "releaseUrl": "https://github.com/LmingXie/install/releases/tag/android-v0.1.18",
-  "notes": "## 更新内容\n\n- 修正：CI gradlew 执行权限与调用方式\n- 新增：AAVE 日均收益估算\n- 新增：AAVE 奖励奖励与播报稳定修复\n- 优化：表单可用性与通知还原\n- 调整：导航重构与市场排序及按钮统一\n- 调整：推送列表与存储管理及首页重构\n- 打磨：下拉刷新触觉、最短展示与失败提示\n- 调整：市场卡片顺序与下拉刷新交互\n- 新增：AAVE V4 收益追踪与地址配置\n- 升级：扩展 2.1.4 与 Android 0.1.9\n- 新增：Android 市场讯息模块与播报优化\n- 新增：内置网页浏览与返回\n- 修正：更新横幅定位与启动页 logo\n- 新增：Android 多代理模块与更新弹窗修复\n- 新增：播报控制同步与多平台更新清单\n- 新增：设置页与应用内下载更新\n- 修正：订阅播报音色选项重复导致报错\n- 新增：双端独立发布与Android自动更新\n- 完善：语音播报自愈与双端版本递增\n- 新增：内置Android端并同步核心优化与.ai文档\n\n## 安装包\n\n| 项 | 值 |\n| --- | --- |\n| 版本 | 0.1.18（versionCode 119） |\n| 文件 | CockpitX-0.1.18-release.apk |\n| SHA-256 | ab00f21a9fc0f19e92e84b854811ca920c72713c2f85156683191e31d84740af |\n| 最低系统 | Android 8.0（API 26） |\n| 更新通道 | Android 独立发布（tag android-v*），与 Chrome 扩展互不影响 |\n| 安装提示 | 首次安装需允许「安装未知来源应用」；覆盖升级请使用官方包（同一发布证书） |\n\n> 本仓库只用于安装包下载与版本更新，不提供源码。"
+  "sha256": "3600dd593558fdc1069ece4456ed523ba596b51e7cbfaf67b03c10c97aa1f4e7",
+  "downloadUrl": "https://github.com/LmingXie/install/releases/download/android-v0.1.19/CockpitX-0.1.19-release.apk",
+  "releaseUrl": "https://github.com/LmingXie/install/releases/tag/android-v0.1.19",
+  "notes": "## 更新内容\n\n- 升级：CI 自动递增版本号 [skip ci]\n- 修正：CI gradlew 执行权限与调用方式\n- 新增：AAVE 日均收益估算\n- 新增：AAVE 奖励奖励与播报稳定修复\n- 优化：表单可用性与通知还原\n- 调整：导航重构与市场排序及按钮统一\n- 调整：推送列表与存储管理及首页重构\n- 打磨：下拉刷新触觉、最短展示与失败提示\n- 调整：市场卡片顺序与下拉刷新交互\n- 新增：AAVE V4 收益追踪与地址配置\n- 升级：扩展 2.1.4 与 Android 0.1.9\n- 新增：Android 市场讯息模块与播报优化\n- 新增：内置网页浏览与返回\n- 修正：更新横幅定位与启动页 logo\n- 新增：Android 多代理模块与更新弹窗修复\n- 新增：播报控制同步与多平台更新清单\n- 新增：设置页与应用内下载更新\n- 修正：订阅播报音色选项重复导致报错\n- 新增：双端独立发布与Android自动更新\n- 完善：语音播报自愈与双端版本递增\n\n## 安装包\n\n| 项 | 值 |\n| --- | --- |\n| 版本 | 0.1.19（versionCode 120） |\n| 文件 | CockpitX-0.1.19-release.apk |\n| SHA-256 | 3600dd593558fdc1069ece4456ed523ba596b51e7cbfaf67b03c10c97aa1f4e7 |\n| 最低系统 | Android 8.0（API 26） |\n| 更新通道 | Android 独立发布（tag android-v*），与 Chrome 扩展互不影响 |\n| 安装提示 | 首次安装需允许「安装未知来源应用」；覆盖升级请使用官方包（同一发布证书） |\n\n> 本仓库只用于安装包下载与版本更新，不提供源码。"
 }
