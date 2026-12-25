@@ -1,12 +1,12 @@
 {
   "platform": "android",
-  "version": "0.3.3",
-  "tag": "android-v0.3.3",
-  "publishedAt": "2026-12-25T06:06:52Z",
-  "fileName": "CockpitX-0.3.3-release.apk",
-  "size": 2735482,
-  "sha256": "f7a87a29736f0cd0ea1b21ac0800966565b0fece8050741c7521479f67a411ab",
-  "downloadUrl": "https://github.com/LmingXie/install/releases/download/android-v0.3.3/CockpitX-0.3.3-release.apk",
-  "releaseUrl": "https://github.com/LmingXie/install/releases/tag/android-v0.3.3",
-  "notes": "## 更新内容\n\n- 修复：Gas 历史走势图触摸拖动 [publish all]\n- 升级：CI 自动递增版本号 [skip ci]\n- 优化：Android 图表触摸交互与收益趋势折线 [publish all]\n- 修复：文章正文展开与 CI 构建依赖 [publish all]\n- 优化：定时播报同步与双端界面修复 [publish all]\n- 新增：矿机收益模块与双端入口 [publish all]\n- 优化：逃顶指标指针图标与说明链接 [publish all]\n- 新增：牛市逃顶指标模块与入口记忆 [publish all]\n- 优化：Gas 热力图缺省图与三档布局 [publish all]\n- 新增：身份验证器弹窗化与订阅定时关闭 [publish all]\n- 优化：Gas 模块中文化交互与按链 15 秒缓存 [publish all]\n\n## 安装包\n\n| 项 | 值 |\n| --- | --- |\n| 版本 | 0.3.3（versionCode 304） |\n| 文件 | CockpitX-0.3.3-release.apk |\n| SHA-256 | f7a87a29736f0cd0ea1b21ac0800966565b0fece8050741c7521479f67a411ab |\n| 最低系统 | Android 8.0（API 26） |\n| 更新通道 | Android 独立发布（tag android-v*），与 Chrome 扩展互不影响 |\n| 安装提示 | 首次安装需允许「安装未知来源应用」；覆盖升级请使用官方包（同一发布证书） |\n\n> 本仓库只用于安装包下载与版本更新，不提供源码。"
+  "version": "0.3.4",
+  "tag": "android-v0.3.4",
+  "publishedAt": "2026-12-25T06:14:33Z",
+  "fileName": "CockpitX-0.3.4-release.apk",
+  "size": 2735722,
+  "sha256": "6843df366ee5caaa6b1f66a5a3365537775534fe6187f93a7ff4967fe9bf3c0f",
+  "downloadUrl": "https://github.com/LmingXie/install/releases/download/android-v0.3.4/CockpitX-0.3.4-release.apk",
+  "releaseUrl": "https://github.com/LmingXie/install/releases/tag/android-v0.3.4",
+  "notes": "## 更新内容\n\n- 优化：Android 图表点击锁定浮窗 [publish all]\n- 升级：CI 自动递增版本号 [skip ci]\n- 修复：Gas 历史走势图触摸拖动 [publish all]\n- 优化：Android 图表触摸交互与收益趋势折线 [publish all]\n- 修复：文章正文展开与 CI 构建依赖 [publish all]\n- 优化：定时播报同步与双端界面修复 [publish all]\n- 新增：矿机收益模块与双端入口 [publish all]\n- 优化：逃顶指标指针图标与说明链接 [publish all]\n- 新增：牛市逃顶指标模块与入口记忆 [publish all]\n- 优化：Gas 热力图缺省图与三档布局 [publish all]\n- 新增：身份验证器弹窗化与订阅定时关闭 [publish all]\n\n## 安装包\n\n| 项 | 值 |\n| --- | --- |\n| 版本 | 0.3.4（versionCode 305） |\n| 文件 | CockpitX-0.3.4-release.apk |\n| SHA-256 | 6843df366ee5caaa6b1f66a5a3365537775534fe6187f93a7ff4967fe9bf3c0f |\n| 最低系统 | Android 8.0（API 26） |\n| 更新通道 | Android 独立发布（tag android-v*），与 Chrome 扩展互不影响 |\n| 安装提示 | 首次安装需允许「安装未知来源应用」；覆盖升级请使用官方包（同一发布证书） |\n\n> 本仓库只用于安装包下载与版本更新，不提供源码。"
 }
