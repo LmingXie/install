@@ -1,12 +1,12 @@
 {
   "platform": "android",
-  "version": "0.3.14",
-  "tag": "android-v0.3.14",
-  "publishedAt": "2026-12-25T10:41:03Z",
-  "fileName": "CockpitX-0.3.14-release.apk",
-  "size": 2714324,
-  "sha256": "0c19816303737a044d749442f36d1293d743dd636390cdc1ddcbc67205ca787c",
-  "downloadUrl": "https://github.com/LmingXie/install/releases/download/android-v0.3.14/CockpitX-0.3.14-release.apk",
-  "releaseUrl": "https://github.com/LmingXie/install/releases/tag/android-v0.3.14",
-  "notes": "## 更新内容\n\n- 升级：CI 自动递增版本号 [skip ci]\n- 优化：云端同步凭据获取引导与白话机制说明 [publish all]\n- 新增：昨日收益归档、订阅关键词过滤与加密配置云端同步 [publish all]\n- 修复：Android 展开全文与双端订阅播报/图表体验优化 [publish all]\n- 优化：R8 精准 keep、描述文案与设置页重排 [publish all]\n- 优化：移除快讯无详情误导提示 [publish all]\n- 优化：播报列表逐条播放与扩展展开行为 [publish all]\n- 优化：订阅视图记忆、语速控制与尾部推广裁剪 [publish all]\n- 新增：文章媒体回显与订阅播报页重构 [publish all]\n- 修复：文章完整正文抓取前移与缓存 [publish all]\n- 规范：Android 图表指针交互全量对齐 [publish all]\n\n## 安装包\n\n| 项 | 值 |\n| --- | --- |\n| 版本 | 0.3.14（versionCode 315） |\n| 文件 | CockpitX-0.3.14-release.apk |\n| SHA-256 | 0c19816303737a044d749442f36d1293d743dd636390cdc1ddcbc67205ca787c |\n| 最低系统 | Android 8.0（API 26） |\n| 更新通道 | Android 独立发布（tag android-v*），与 Chrome 扩展互不影响 |\n| 安装提示 | 首次安装需允许「安装未知来源应用」；覆盖升级请使用官方包（同一发布证书） |\n\n> 本仓库只用于安装包下载与版本更新，不提供源码。"
+  "version": "0.3.15",
+  "tag": "android-v0.3.15",
+  "publishedAt": "2026-12-25T10:50:39Z",
+  "fileName": "CockpitX-0.3.15-release.apk",
+  "size": 2714636,
+  "sha256": "aedc88d2e01bf8a11329c6147023af4aa3b417aac56c813bb6967ce2590e4ee8",
+  "downloadUrl": "https://github.com/LmingXie/install/releases/download/android-v0.3.15/CockpitX-0.3.15-release.apk",
+  "releaseUrl": "https://github.com/LmingXie/install/releases/tag/android-v0.3.15",
+  "notes": "## 更新内容\n\n- 优化：云端同步凭据本机回显查看 [publish all]\n- 升级：CI 自动递增版本号 [skip ci]\n- 优化：云端同步凭据获取引导与白话机制说明 [publish all]\n- 新增：昨日收益归档、订阅关键词过滤与加密配置云端同步 [publish all]\n- 修复：Android 展开全文与双端订阅播报/图表体验优化 [publish all]\n- 优化：R8 精准 keep、描述文案与设置页重排 [publish all]\n- 优化：移除快讯无详情误导提示 [publish all]\n- 优化：播报列表逐条播放与扩展展开行为 [publish all]\n- 优化：订阅视图记忆、语速控制与尾部推广裁剪 [publish all]\n- 新增：文章媒体回显与订阅播报页重构 [publish all]\n- 修复：文章完整正文抓取前移与缓存 [publish all]\n\n## 安装包\n\n| 项 | 值 |\n| --- | --- |\n| 版本 | 0.3.15（versionCode 316） |\n| 文件 | CockpitX-0.3.15-release.apk |\n| SHA-256 | aedc88d2e01bf8a11329c6147023af4aa3b417aac56c813bb6967ce2590e4ee8 |\n| 最低系统 | Android 8.0（API 26） |\n| 更新通道 | Android 独立发布（tag android-v*），与 Chrome 扩展互不影响 |\n| 安装提示 | 首次安装需允许「安装未知来源应用」；覆盖升级请使用官方包（同一发布证书） |\n\n> 本仓库只用于安装包下载与版本更新，不提供源码。"
 }
