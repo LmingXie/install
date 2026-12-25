@@ -1,12 +1,12 @@
 {
   "platform": "android",
-  "version": "0.2.17",
-  "tag": "android-v0.2.17",
-  "publishedAt": "2026-12-25T02:50:45Z",
-  "fileName": "CockpitX-0.2.17-release.apk",
-  "size": 2701712,
-  "sha256": "edcd7181013004ee2dd24d77af8c8c6c94ddb1287bbb26520bf1c377655bce5f",
-  "downloadUrl": "https://github.com/LmingXie/install/releases/download/android-v0.2.17/CockpitX-0.2.17-release.apk",
-  "releaseUrl": "https://github.com/LmingXie/install/releases/tag/android-v0.2.17",
-  "notes": "## 更新内容\n\n- 优化：Gas 热力图缺省图与三档布局 [publish all]\n- 升级：CI 自动递增版本号 [skip ci]\n- 新增：身份验证器弹窗化与订阅定时关闭 [publish all]\n- 优化：Gas 模块中文化交互与按链 15 秒缓存 [publish all]\n- 新增：双端 Gas Tracker 模块与 Android 导航调整 [publish all]\n- 优化：固定子页返回标题、折叠阻尼与推送列表滚动条 [publish all]\n- 新增：Android 冷启动更新检测与忽略更新持久化 [publish android]\n- 修正：下载完成后再打开管理页与 Android 首屏直接加载 [publish all]\n- 同步：Android 市场模块与扩展同源及恐惧贪婪历史 [publish android]\n- 新增：扩展恐惧贪婪历史双轴图与 dataZoom 交互 [publish extension]\n- 优化：ETF 图表默认展示与扩展懒加载、popup 宽度收紧 [publish both]\n- 整理：发布术语统一为多平台/跨平台，workflow both 调整为 all [deps-only]\n- 优化：popup 图标布局、子页记忆与收益汇总点击提示 [publish both]\n\n## 安装包\n\n| 项 | 值 |\n| --- | --- |\n| 版本 | 0.2.17（versionCode 218） |\n| 文件 | CockpitX-0.2.17-release.apk |\n| SHA-256 | edcd7181013004ee2dd24d77af8c8c6c94ddb1287bbb26520bf1c377655bce5f |\n| 最低系统 | Android 8.0（API 26） |\n| 更新通道 | Android 独立发布（tag android-v*），与 Chrome 扩展互不影响 |\n| 安装提示 | 首次安装需允许「安装未知来源应用」；覆盖升级请使用官方包（同一发布证书） |\n\n> 本仓库只用于安装包下载与版本更新，不提供源码。"
+  "version": "0.2.18",
+  "tag": "android-v0.2.18",
+  "publishedAt": "2026-12-25T03:57:32Z",
+  "fileName": "CockpitX-0.2.18-release.apk",
+  "size": 2708268,
+  "sha256": "f8861c408b9be20bf57ae7f28f3f21900513c5921d2057ea6a2e1276f2f86fc5",
+  "downloadUrl": "https://github.com/LmingXie/install/releases/download/android-v0.2.18/CockpitX-0.2.18-release.apk",
+  "releaseUrl": "https://github.com/LmingXie/install/releases/tag/android-v0.2.18",
+  "notes": "## 更新内容\n\n- 新增：牛市逃顶指标模块与入口记忆 [publish all]\n- 升级：CI 自动递增版本号 [skip ci]\n- 优化：Gas 热力图缺省图与三档布局 [publish all]\n- 新增：身份验证器弹窗化与订阅定时关闭 [publish all]\n- 优化：Gas 模块中文化交互与按链 15 秒缓存 [publish all]\n- 新增：双端 Gas Tracker 模块与 Android 导航调整 [publish all]\n- 优化：固定子页返回标题、折叠阻尼与推送列表滚动条 [publish all]\n- 新增：Android 冷启动更新检测与忽略更新持久化 [publish android]\n- 修正：下载完成后再打开管理页与 Android 首屏直接加载 [publish all]\n- 同步：Android 市场模块与扩展同源及恐惧贪婪历史 [publish android]\n- 新增：扩展恐惧贪婪历史双轴图与 dataZoom 交互 [publish extension]\n- 优化：ETF 图表默认展示与扩展懒加载、popup 宽度收紧 [publish both]\n- 整理：发布术语统一为多平台/跨平台，workflow both 调整为 all [deps-only]\n\n## 安装包\n\n| 项 | 值 |\n| --- | --- |\n| 版本 | 0.2.18（versionCode 219） |\n| 文件 | CockpitX-0.2.18-release.apk |\n| SHA-256 | f8861c408b9be20bf57ae7f28f3f21900513c5921d2057ea6a2e1276f2f86fc5 |\n| 最低系统 | Android 8.0（API 26） |\n| 更新通道 | Android 独立发布（tag android-v*），与 Chrome 扩展互不影响 |\n| 安装提示 | 首次安装需允许「安装未知来源应用」；覆盖升级请使用官方包（同一发布证书） |\n\n> 本仓库只用于安装包下载与版本更新，不提供源码。"
 }
