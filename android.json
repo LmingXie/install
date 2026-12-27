@@ -1,12 +1,12 @@
 {
   "platform": "android",
-  "version": "0.4.1",
-  "tag": "android-v0.4.1",
-  "publishedAt": "2026-12-27T02:58:03Z",
-  "fileName": "CockpitX-0.4.1-release.apk",
-  "size": 2720066,
-  "sha256": "b26f524f972fe7ece16dbf606148906a527a48cdf6e5ff82e2dd9602634c6686",
-  "downloadUrl": "https://github.com/LmingXie/install/releases/download/android-v0.4.1/CockpitX-0.4.1-release.apk",
-  "releaseUrl": "https://github.com/LmingXie/install/releases/tag/android-v0.4.1",
-  "notes": "## 更新内容\n\n- 修正：双端身份验证器表单输入崩溃 [publish all]\n- 升级：CI 自动递增版本号 [skip ci]\n- 修正：热力图日期重叠、APY 同步官网 [publish all]\n- 加固：全局异常捕获与崩溃安全恢复，验证跨午夜时段 [publish all]\n- 修复：定时播报时段外前台服务闪退，订阅设置平铺与语速回显 [publish all]\n- 优化：官方预估展示、云端同步折叠与订阅搜索高亮 [publish all]\n- 修复：更新缓存校验、系统返回键导航与收益汇总排版 [publish all]\n- 优化：Android 设置页菜单化与收益汇总展示，新增 ADB 一键安装 [publish all]\n- 优化：云端同步凭据本机回显查看 [publish all]\n- 优化：云端同步凭据获取引导与白话机制说明 [publish all]\n- 新增：昨日收益归档、订阅关键词过滤与加密配置云端同步 [publish all]\n\n## 安装包\n\n| 项 | 值 |\n| --- | --- |\n| 版本 | 0.4.1（versionCode 402） |\n| 文件 | CockpitX-0.4.1-release.apk |\n| SHA-256 | b26f524f972fe7ece16dbf606148906a527a48cdf6e5ff82e2dd9602634c6686 |\n| 最低系统 | Android 8.0（API 26） |\n| 更新通道 | Android 独立发布（tag android-v*），与 Chrome 扩展互不影响 |\n| 安装提示 | 首次安装需允许「安装未知来源应用」；覆盖升级请使用官方包（同一发布证书） |\n\n> 本仓库只用于安装包下载与版本更新，不提供源码。"
+  "version": "0.4.2",
+  "tag": "android-v0.4.2",
+  "publishedAt": "2026-12-27T13:20:11Z",
+  "fileName": "CockpitX-0.4.2-release.apk",
+  "size": 2724126,
+  "sha256": "cdec07f7e163b2f208c2736197b724e64fc4c3fc87a98902407b40fd9321cd64",
+  "downloadUrl": "https://github.com/LmingXie/install/releases/download/android-v0.4.2/CockpitX-0.4.2-release.apk",
+  "releaseUrl": "https://github.com/LmingXie/install/releases/tag/android-v0.4.2",
+  "notes": "## 更新内容\n\n- 修正：通知交互、收益双折线与手势优化 [publish all]\n- 升级：CI 自动递增版本号 [skip ci]\n- 修正：双端身份验证器表单输入崩溃 [publish all]\n- 修正：热力图日期重叠、APY 同步官网 [publish all]\n- 加固：全局异常捕获与崩溃安全恢复，验证跨午夜时段 [publish all]\n- 修复：定时播报时段外前台服务闪退，订阅设置平铺与语速回显 [publish all]\n- 优化：官方预估展示、云端同步折叠与订阅搜索高亮 [publish all]\n- 修复：更新缓存校验、系统返回键导航与收益汇总排版 [publish all]\n- 优化：Android 设置页菜单化与收益汇总展示，新增 ADB 一键安装 [publish all]\n- 优化：云端同步凭据本机回显查看 [publish all]\n- 优化：云端同步凭据获取引导与白话机制说明 [publish all]\n\n## 安装包\n\n| 项 | 值 |\n| --- | --- |\n| 版本 | 0.4.2（versionCode 403） |\n| 文件 | CockpitX-0.4.2-release.apk |\n| SHA-256 | cdec07f7e163b2f208c2736197b724e64fc4c3fc87a98902407b40fd9321cd64 |\n| 最低系统 | Android 8.0（API 26） |\n| 更新通道 | Android 独立发布（tag android-v*），与 Chrome 扩展互不影响 |\n| 安装提示 | 首次安装需允许「安装未知来源应用」；覆盖升级请使用官方包（同一发布证书） |\n\n> 本仓库只用于安装包下载与版本更新，不提供源码。"
 }
