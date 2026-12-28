@@ -1,12 +1,12 @@
 {
   "platform": "ext",
-  "version": "2.4.8",
-  "tag": "ext-v2.4.8",
-  "publishedAt": "2026-12-28T03:08:47Z",
-  "fileName": "XCockpit-2.4.8.zip",
-  "size": 2237349,
-  "sha256": "3d10dfed09a7a073c93460d0407e6df7346aa6a67506af867920ef5c850923ab",
-  "downloadUrl": "https://github.com/LmingXie/install/releases/download/ext-v2.4.8/XCockpit-2.4.8.zip",
-  "releaseUrl": "https://github.com/LmingXie/install/releases/tag/ext-v2.4.8",
-  "notes": "## 更新内容\n\n- 优化：双端细滚动条与订阅播报列表留白 [publish all]\n- 修复：深色模式对比色与扩展下载双开 [publish all]\n- 新增：双端外观设置与全局深色模式 [publish all]\n- 修正：统一收益轴与 Android 滑动通知定位 [publish all]\n- 修正：收益趋势每日差分与图表浮窗收起 [publish all]\n- 调整：收益趋势区间切换与六个月归档 [publish all]\n- 修正：通知交互、收益双折线与手势优化 [publish all]\n- 修正：双端身份验证器表单输入崩溃 [publish all]\n- 修正：热力图日期重叠、APY 同步官网 [publish all]\n- 修复：定时播报时段外前台服务闪退，订阅设置平铺与语速回显 [publish all]\n- 优化：官方预估展示、云端同步折叠与订阅搜索高亮 [publish all]\n- 修复：更新缓存校验、系统返回键导航与收益汇总排版 [publish all]\n- 优化：Android 设置页菜单化与收益汇总展示，新增 ADB 一键安装 [publish all]\n- 优化：云端同步凭据本机回显查看 [publish all]\n- 修复：云端同步 Gist ID 持久化与菜单文案 [publish all]\n- 优化：云端同步凭据获取引导与白话机制说明 [publish all]\n- 新增：昨日收益归档、订阅关键词过滤与加密配置云端同步 [publish all]\n- 修复：Android 展开全文与双端订阅播报/图表体验优化 [publish all]\n- 优化：R8 精准 keep、描述文案与设置页重排 [publish all]\n- 优化：移除快讯无详情误导提示 [publish all]\n\n## 安装包\n\n| 项 | 值 |\n| --- | --- |\n| 版本 | 2.4.8 |\n| 文件 | XCockpit-2.4.8.zip |\n| SHA-256 | 3d10dfed09a7a073c93460d0407e6df7346aa6a67506af867920ef5c850923ab |\n| 安装方式 | 解压后在 chrome://extensions 开启开发者模式，选择「加载已解压的扩展程序」 |\n| 更新通道 | 扩展独立发布（tag ext-v*），与 Android 版本互不影响 |\n\n> 本仓库只用于安装包下载与版本更新，不提供源码。"
+  "version": "2.4.9",
+  "tag": "ext-v2.4.9",
+  "publishedAt": "2026-12-28T10:20:58Z",
+  "fileName": "XCockpit-2.4.9.zip",
+  "size": 2237536,
+  "sha256": "5bfa24a9bf8fbdbb121a2c8f504d71269519d78170978300fbd7fbc0eefd4f30",
+  "downloadUrl": "https://github.com/LmingXie/install/releases/download/ext-v2.4.9/XCockpit-2.4.9.zip",
+  "releaseUrl": "https://github.com/LmingXie/install/releases/tag/ext-v2.4.9",
+  "notes": "## 更新内容\n\n- 优化：扩展通知到时收起并保留在通知中心 [publish extension]\n- 优化：双端细滚动条与订阅播报列表留白 [publish all]\n- 修复：深色模式对比色与扩展下载双开 [publish all]\n- 新增：双端外观设置与全局深色模式 [publish all]\n- 修正：统一收益轴与 Android 滑动通知定位 [publish all]\n- 修正：收益趋势每日差分与图表浮窗收起 [publish all]\n- 调整：收益趋势区间切换与六个月归档 [publish all]\n- 修正：通知交互、收益双折线与手势优化 [publish all]\n- 修正：双端身份验证器表单输入崩溃 [publish all]\n- 修正：热力图日期重叠、APY 同步官网 [publish all]\n- 修复：定时播报时段外前台服务闪退，订阅设置平铺与语速回显 [publish all]\n- 优化：官方预估展示、云端同步折叠与订阅搜索高亮 [publish all]\n- 修复：更新缓存校验、系统返回键导航与收益汇总排版 [publish all]\n- 优化：Android 设置页菜单化与收益汇总展示，新增 ADB 一键安装 [publish all]\n- 优化：云端同步凭据本机回显查看 [publish all]\n- 修复：云端同步 Gist ID 持久化与菜单文案 [publish all]\n- 优化：云端同步凭据获取引导与白话机制说明 [publish all]\n- 新增：昨日收益归档、订阅关键词过滤与加密配置云端同步 [publish all]\n- 修复：Android 展开全文与双端订阅播报/图表体验优化 [publish all]\n- 优化：R8 精准 keep、描述文案与设置页重排 [publish all]\n\n## 安装包\n\n| 项 | 值 |\n| --- | --- |\n| 版本 | 2.4.9 |\n| 文件 | XCockpit-2.4.9.zip |\n| SHA-256 | 5bfa24a9bf8fbdbb121a2c8f504d71269519d78170978300fbd7fbc0eefd4f30 |\n| 安装方式 | 解压后在 chrome://extensions 开启开发者模式，选择「加载已解压的扩展程序」 |\n| 更新通道 | 扩展独立发布（tag ext-v*），与 Android 版本互不影响 |\n\n> 本仓库只用于安装包下载与版本更新，不提供源码。"
 }
