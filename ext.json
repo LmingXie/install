@@ -1,12 +1,12 @@
 {
   "platform": "ext",
-  "version": "2.4.10",
-  "tag": "ext-v2.4.10",
-  "publishedAt": "2026-12-29T02:20:10Z",
-  "fileName": "XCockpit-2.4.10.zip",
-  "size": 2238454,
-  "sha256": "09c753dada3309255684d06d635b3ed2dcc4d577fe0c55b17c70c8160770accd",
-  "downloadUrl": "https://github.com/LmingXie/install/releases/download/ext-v2.4.10/XCockpit-2.4.10.zip",
-  "releaseUrl": "https://github.com/LmingXie/install/releases/tag/ext-v2.4.10",
-  "notes": "## 更新内容\n\n- 重构：市场收益按当地日界快照差分统计 [publish all]\n- 优化：扩展通知到时收起并保留在通知中心 [publish extension]\n- 优化：双端细滚动条与订阅播报列表留白 [publish all]\n- 修复：深色模式对比色与扩展下载双开 [publish all]\n- 新增：双端外观设置与全局深色模式 [publish all]\n- 修正：统一收益轴与 Android 滑动通知定位 [publish all]\n- 修正：收益趋势每日差分与图表浮窗收起 [publish all]\n- 调整：收益趋势区间切换与六个月归档 [publish all]\n- 修正：通知交互、收益双折线与手势优化 [publish all]\n- 修正：双端身份验证器表单输入崩溃 [publish all]\n- 修正：热力图日期重叠、APY 同步官网 [publish all]\n- 修复：定时播报时段外前台服务闪退，订阅设置平铺与语速回显 [publish all]\n- 优化：官方预估展示、云端同步折叠与订阅搜索高亮 [publish all]\n- 修复：更新缓存校验、系统返回键导航与收益汇总排版 [publish all]\n- 优化：Android 设置页菜单化与收益汇总展示，新增 ADB 一键安装 [publish all]\n- 优化：云端同步凭据本机回显查看 [publish all]\n- 修复：云端同步 Gist ID 持久化与菜单文案 [publish all]\n- 优化：云端同步凭据获取引导与白话机制说明 [publish all]\n- 新增：昨日收益归档、订阅关键词过滤与加密配置云端同步 [publish all]\n- 修复：Android 展开全文与双端订阅播报/图表体验优化 [publish all]\n\n## 安装包\n\n| 项 | 值 |\n| --- | --- |\n| 版本 | 2.4.10 |\n| 文件 | XCockpit-2.4.10.zip |\n| SHA-256 | 09c753dada3309255684d06d635b3ed2dcc4d577fe0c55b17c70c8160770accd |\n| 安装方式 | 解压后在 chrome://extensions 开启开发者模式，选择「加载已解压的扩展程序」 |\n| 更新通道 | 扩展独立发布（tag ext-v*），与 Android 版本互不影响 |\n\n> 本仓库只用于安装包下载与版本更新，不提供源码。"
+  "version": "2.4.11",
+  "tag": "ext-v2.4.11",
+  "publishedAt": "2026-12-29T03:14:52Z",
+  "fileName": "XCockpit-2.4.11.zip",
+  "size": 2238621,
+  "sha256": "1d76e0793a5c292ff37b4b38483bd63da2f433bd9685e4dfe596e44e216f3c30",
+  "downloadUrl": "https://github.com/LmingXie/install/releases/download/ext-v2.4.11/XCockpit-2.4.11.zip",
+  "releaseUrl": "https://github.com/LmingXie/install/releases/tag/ext-v2.4.11",
+  "notes": "## 更新内容\n\n- 修复：Android 外观启动页与洞察深度文章采集 [publish all]\n- 重构：市场收益按当地日界快照差分统计 [publish all]\n- 优化：扩展通知到时收起并保留在通知中心 [publish extension]\n- 优化：双端细滚动条与订阅播报列表留白 [publish all]\n- 修复：深色模式对比色与扩展下载双开 [publish all]\n- 新增：双端外观设置与全局深色模式 [publish all]\n- 修正：统一收益轴与 Android 滑动通知定位 [publish all]\n- 修正：收益趋势每日差分与图表浮窗收起 [publish all]\n- 调整：收益趋势区间切换与六个月归档 [publish all]\n- 修正：通知交互、收益双折线与手势优化 [publish all]\n- 修正：双端身份验证器表单输入崩溃 [publish all]\n- 修正：热力图日期重叠、APY 同步官网 [publish all]\n- 修复：定时播报时段外前台服务闪退，订阅设置平铺与语速回显 [publish all]\n- 优化：官方预估展示、云端同步折叠与订阅搜索高亮 [publish all]\n- 修复：更新缓存校验、系统返回键导航与收益汇总排版 [publish all]\n- 优化：Android 设置页菜单化与收益汇总展示，新增 ADB 一键安装 [publish all]\n- 优化：云端同步凭据本机回显查看 [publish all]\n- 修复：云端同步 Gist ID 持久化与菜单文案 [publish all]\n- 优化：云端同步凭据获取引导与白话机制说明 [publish all]\n- 新增：昨日收益归档、订阅关键词过滤与加密配置云端同步 [publish all]\n\n## 安装包\n\n| 项 | 值 |\n| --- | --- |\n| 版本 | 2.4.11 |\n| 文件 | XCockpit-2.4.11.zip |\n| SHA-256 | 1d76e0793a5c292ff37b4b38483bd63da2f433bd9685e4dfe596e44e216f3c30 |\n| 安装方式 | 解压后在 chrome://extensions 开启开发者模式，选择「加载已解压的扩展程序」 |\n| 更新通道 | 扩展独立发布（tag ext-v*），与 Android 版本互不影响 |\n\n> 本仓库只用于安装包下载与版本更新，不提供源码。"
 }
