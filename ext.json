@@ -1,12 +1,12 @@
 {
   "platform": "ext",
-  "version": "2.4.16",
-  "tag": "ext-v2.4.16",
-  "publishedAt": "2026-12-29T06:50:50Z",
-  "fileName": "XCockpit-2.4.16.zip",
-  "size": 2241936,
-  "sha256": "7f8edfb5387e5de06959d8e31c0decaf55e9cb55bcdec5bbd556844dcf1db609",
-  "downloadUrl": "https://github.com/LmingXie/install/releases/download/ext-v2.4.16/XCockpit-2.4.16.zip",
-  "releaseUrl": "https://github.com/LmingXie/install/releases/tag/ext-v2.4.16",
-  "notes": "## 更新内容\n\n- 优化：汇率请求失败退避避免频繁重试 [publish all]\n- 新增：持仓统计 CNY 人民币换算 [publish all]\n- 优化：BTC 类资产数量与 APY 高精度展示 [publish all]\n- 优化：APY 居中、持仓统计折叠与持仓成本盈亏 [publish all]\n- 优化：APY 一览链图标、居中标题与六池清单 [publish all]\n- 修复：收益趋势按日期合并新旧历史点 [publish all]\n- 修复：Android 外观启动页与洞察深度文章采集 [publish all]\n- 重构：市场收益按当地日界快照差分统计 [publish all]\n- 优化：扩展通知到时收起并保留在通知中心 [publish extension]\n- 优化：双端细滚动条与订阅播报列表留白 [publish all]\n- 修复：深色模式对比色与扩展下载双开 [publish all]\n- 新增：双端外观设置与全局深色模式 [publish all]\n- 修正：统一收益轴与 Android 滑动通知定位 [publish all]\n- 修正：收益趋势每日差分与图表浮窗收起 [publish all]\n- 调整：收益趋势区间切换与六个月归档 [publish all]\n- 修正：通知交互、收益双折线与手势优化 [publish all]\n- 修正：双端身份验证器表单输入崩溃 [publish all]\n- 修正：热力图日期重叠、APY 同步官网 [publish all]\n- 修复：定时播报时段外前台服务闪退，订阅设置平铺与语速回显 [publish all]\n- 优化：官方预估展示、云端同步折叠与订阅搜索高亮 [publish all]\n\n## 安装包\n\n| 项 | 值 |\n| --- | --- |\n| 版本 | 2.4.16 |\n| 文件 | XCockpit-2.4.16.zip |\n| SHA-256 | 7f8edfb5387e5de06959d8e31c0decaf55e9cb55bcdec5bbd556844dcf1db609 |\n| 安装方式 | 解压后在 chrome://extensions 开启开发者模式，选择「加载已解压的扩展程序」 |\n| 更新通道 | 扩展独立发布（tag ext-v*），与 Android 版本互不影响 |\n\n> 本仓库只用于安装包下载与版本更新，不提供源码。"
+  "version": "2.4.17",
+  "tag": "ext-v2.4.17",
+  "publishedAt": "2026-12-29T08:31:17Z",
+  "fileName": "XCockpit-2.4.17.zip",
+  "size": 2241892,
+  "sha256": "3001a1233e36cc50f3adfa31dd39de67ce68d3fc2ff5952dba0dcf45f0c53288",
+  "downloadUrl": "https://github.com/LmingXie/install/releases/download/ext-v2.4.17/XCockpit-2.4.17.zip",
+  "releaseUrl": "https://github.com/LmingXie/install/releases/tag/ext-v2.4.17",
+  "notes": "## 更新内容\n\n- 优化：双端市场与订阅播报深色细节 [publish all]\n- 优化：汇率请求失败退避避免频繁重试 [publish all]\n- 新增：持仓统计 CNY 人民币换算 [publish all]\n- 优化：BTC 类资产数量与 APY 高精度展示 [publish all]\n- 优化：APY 居中、持仓统计折叠与持仓成本盈亏 [publish all]\n- 优化：APY 一览链图标、居中标题与六池清单 [publish all]\n- 修复：收益趋势按日期合并新旧历史点 [publish all]\n- 修复：Android 外观启动页与洞察深度文章采集 [publish all]\n- 重构：市场收益按当地日界快照差分统计 [publish all]\n- 优化：扩展通知到时收起并保留在通知中心 [publish extension]\n- 优化：双端细滚动条与订阅播报列表留白 [publish all]\n- 修复：深色模式对比色与扩展下载双开 [publish all]\n- 新增：双端外观设置与全局深色模式 [publish all]\n- 修正：统一收益轴与 Android 滑动通知定位 [publish all]\n- 修正：收益趋势每日差分与图表浮窗收起 [publish all]\n- 调整：收益趋势区间切换与六个月归档 [publish all]\n- 修正：通知交互、收益双折线与手势优化 [publish all]\n- 修正：双端身份验证器表单输入崩溃 [publish all]\n- 修正：热力图日期重叠、APY 同步官网 [publish all]\n- 修复：定时播报时段外前台服务闪退，订阅设置平铺与语速回显 [publish all]\n\n## 安装包\n\n| 项 | 值 |\n| --- | --- |\n| 版本 | 2.4.17 |\n| 文件 | XCockpit-2.4.17.zip |\n| SHA-256 | 3001a1233e36cc50f3adfa31dd39de67ce68d3fc2ff5952dba0dcf45f0c53288 |\n| 安装方式 | 解压后在 chrome://extensions 开启开发者模式，选择「加载已解压的扩展程序」 |\n| 更新通道 | 扩展独立发布（tag ext-v*），与 Android 版本互不影响 |\n\n> 本仓库只用于安装包下载与版本更新，不提供源码。"
 }
