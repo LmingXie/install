@@ -1,12 +1,12 @@
 {
   "platform": "ext",
-  "version": "2.5.5",
-  "tag": "ext-v2.5.5",
-  "publishedAt": "2026-12-30T11:25:19Z",
-  "fileName": "XCockpit-2.5.5.zip",
-  "size": 2247546,
-  "sha256": "768e3c5fc1fb49cf89b9da9812952820977618370ec95fb2d99346effdec0956",
-  "downloadUrl": "https://github.com/LmingXie/install/releases/download/ext-v2.5.5/XCockpit-2.5.5.zip",
-  "releaseUrl": "https://github.com/LmingXie/install/releases/tag/ext-v2.5.5",
-  "notes": "## 更新内容\n\n- 改造：TTS 引擎适配与 Android 资源评估脚本 [publish all]\n- 修复：扩展与安卓播报句级高亮同步改造 [publish all]\n- 规范：第三方接口请求头对齐官网浏览器口径 [publish all]\n- 优化：市场页收益金额改为真实金额展示 [publish all]\n- 优化：播报列表交互与市场持仓展示 [publish all]\n- 完善：全接口代理兼容与分流诊断 [publish all]\n- 修复：洞察文章跨来源重复推送\n- 优化：通知收起与市场体验升级 [publish all]\n- 优化：双端市场与订阅播报深色细节 [publish all]\n- 优化：汇率请求失败退避避免频繁重试 [publish all]\n- 新增：持仓统计 CNY 人民币换算 [publish all]\n- 优化：BTC 类资产数量与 APY 高精度展示 [publish all]\n- 优化：APY 居中、持仓统计折叠与持仓成本盈亏 [publish all]\n- 优化：APY 一览链图标、居中标题与六池清单 [publish all]\n- 修复：收益趋势按日期合并新旧历史点 [publish all]\n- 修复：Android 外观启动页与洞察深度文章采集 [publish all]\n- 重构：市场收益按当地日界快照差分统计 [publish all]\n- 优化：扩展通知到时收起并保留在通知中心 [publish extension]\n- 优化：双端细滚动条与订阅播报列表留白 [publish all]\n- 修复：深色模式对比色与扩展下载双开 [publish all]\n\n## 安装包\n\n| 项 | 值 |\n| --- | --- |\n| 版本 | 2.5.5 |\n| 文件 | XCockpit-2.5.5.zip |\n| SHA-256 | 768e3c5fc1fb49cf89b9da9812952820977618370ec95fb2d99346effdec0956 |\n| 安装方式 | 解压后在 chrome://extensions 开启开发者模式，选择「加载已解压的扩展程序」 |\n| 更新通道 | 扩展独立发布（tag ext-v*），与 Android 版本互不影响 |\n\n> 本仓库只用于安装包下载与版本更新，不提供源码。"
+  "version": "2.5.6",
+  "tag": "ext-v2.5.6",
+  "publishedAt": "2026-12-30T12:04:41Z",
+  "fileName": "XCockpit-2.5.6.zip",
+  "size": 21683929,
+  "sha256": "fded223ca5b2b5eff01c20a2a2156e1e150f3f22b7ccf7f0d1a074200a57ffcc",
+  "downloadUrl": "https://github.com/LmingXie/install/releases/download/ext-v2.5.6/XCockpit-2.5.6.zip",
+  "releaseUrl": "https://github.com/LmingXie/install/releases/tag/ext-v2.5.6",
+  "notes": "## 更新内容\n\n- 新增：内置 mili-tts 苏晴陆川林溪三音色 [publish all]\n- 改造：TTS 引擎适配与 Android 资源评估脚本 [publish all]\n- 修复：扩展与安卓播报句级高亮同步改造 [publish all]\n- 规范：第三方接口请求头对齐官网浏览器口径 [publish all]\n- 优化：市场页收益金额改为真实金额展示 [publish all]\n- 优化：播报列表交互与市场持仓展示 [publish all]\n- 完善：全接口代理兼容与分流诊断 [publish all]\n- 修复：洞察文章跨来源重复推送\n- 优化：通知收起与市场体验升级 [publish all]\n- 优化：双端市场与订阅播报深色细节 [publish all]\n- 优化：汇率请求失败退避避免频繁重试 [publish all]\n- 新增：持仓统计 CNY 人民币换算 [publish all]\n- 优化：BTC 类资产数量与 APY 高精度展示 [publish all]\n- 优化：APY 居中、持仓统计折叠与持仓成本盈亏 [publish all]\n- 优化：APY 一览链图标、居中标题与六池清单 [publish all]\n- 修复：收益趋势按日期合并新旧历史点 [publish all]\n- 修复：Android 外观启动页与洞察深度文章采集 [publish all]\n- 重构：市场收益按当地日界快照差分统计 [publish all]\n- 优化：扩展通知到时收起并保留在通知中心 [publish extension]\n- 优化：双端细滚动条与订阅播报列表留白 [publish all]\n\n## 安装包\n\n| 项 | 值 |\n| --- | --- |\n| 版本 | 2.5.6 |\n| 文件 | XCockpit-2.5.6.zip |\n| SHA-256 | fded223ca5b2b5eff01c20a2a2156e1e150f3f22b7ccf7f0d1a074200a57ffcc |\n| 安装方式 | 解压后在 chrome://extensions 开启开发者模式，选择「加载已解压的扩展程序」 |\n| 更新通道 | 扩展独立发布（tag ext-v*），与 Android 版本互不影响 |\n\n> 本仓库只用于安装包下载与版本更新，不提供源码。"
 }
