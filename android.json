@@ -1,12 +1,12 @@
 {
   "platform": "android",
-  "version": "0.5.5",
-  "tag": "android-v0.5.5",
-  "publishedAt": "2026-12-30T02:54:58Z",
-  "fileName": "CockpitX-0.5.5-release.apk",
-  "size": 55498280,
-  "sha256": "3f1c0d146e270c36f308ab7431ed9188f908ae52340e03155ae06c87350289e9",
-  "downloadUrl": "https://github.com/LmingXie/install/releases/download/android-v0.5.5/CockpitX-0.5.5-release.apk",
-  "releaseUrl": "https://github.com/LmingXie/install/releases/tag/android-v0.5.5",
-  "notes": "## 更新内容\n\n- 新增：Android 订阅节点导入与多选分流 [publish android]\n- 升级：CI 自动递增版本号 [skip ci]\n- 接入：Android :proxy 内核进程与 LOCAL_CORE 分流 [publish android]\n- 新增：proxy-core 契约与 PoC 核对 [publish android]\n- 修复：Android 浅色状态栏白底白字 [publish android]\n- 修复：洞察文章跨来源重复推送\n- 优化：通知收起与市场体验升级 [publish all]\n- 优化：双端市场与订阅播报深色细节 [publish all]\n- 优化：汇率请求失败退避避免频繁重试 [publish all]\n- 新增：持仓统计 CNY 人民币换算 [publish all]\n- 优化：BTC 类资产数量与 APY 高精度展示 [publish all]\n- 优化：APY 居中、持仓统计折叠与持仓成本盈亏 [publish all]\n\n## 安装包\n\n| 项 | 值 |\n| --- | --- |\n| 版本 | 0.5.5（versionCode 506） |\n| 文件 | CockpitX-0.5.5-release.apk |\n| SHA-256 | 3f1c0d146e270c36f308ab7431ed9188f908ae52340e03155ae06c87350289e9 |\n| 最低系统 | Android 8.0（API 26） |\n| 更新通道 | Android 独立发布（tag android-v*），与 Chrome 扩展互不影响 |\n| 安装提示 | 首次安装需允许「安装未知来源应用」；覆盖升级请使用官方包（同一发布证书） |\n\n> 本仓库只用于安装包下载与版本更新，不提供源码。"
+  "version": "0.5.6",
+  "tag": "android-v0.5.6",
+  "publishedAt": "2026-12-30T03:02:02Z",
+  "fileName": "CockpitX-0.5.6-release.apk",
+  "size": 55499260,
+  "sha256": "0204be2d36ab57703468eb3b8f14079d671fdc4eee36e22486df7cb4a5fba60f",
+  "downloadUrl": "https://github.com/LmingXie/install/releases/download/android-v0.5.6/CockpitX-0.5.6-release.apk",
+  "releaseUrl": "https://github.com/LmingXie/install/releases/tag/android-v0.5.6",
+  "notes": "## 更新内容\n\n- 重构：VMess 订阅与手动排序节点分流 [publish android]\n- 升级：CI 自动递增版本号 [skip ci]\n- 新增：Android 订阅节点导入与多选分流 [publish android]\n- 接入：Android :proxy 内核进程与 LOCAL_CORE 分流 [publish android]\n- 新增：proxy-core 契约与 PoC 核对 [publish android]\n- 修复：Android 浅色状态栏白底白字 [publish android]\n- 修复：洞察文章跨来源重复推送\n- 优化：通知收起与市场体验升级 [publish all]\n- 优化：双端市场与订阅播报深色细节 [publish all]\n- 优化：汇率请求失败退避避免频繁重试 [publish all]\n- 新增：持仓统计 CNY 人民币换算 [publish all]\n- 优化：BTC 类资产数量与 APY 高精度展示 [publish all]\n\n## 安装包\n\n| 项 | 值 |\n| --- | --- |\n| 版本 | 0.5.6（versionCode 507） |\n| 文件 | CockpitX-0.5.6-release.apk |\n| SHA-256 | 0204be2d36ab57703468eb3b8f14079d671fdc4eee36e22486df7cb4a5fba60f |\n| 最低系统 | Android 8.0（API 26） |\n| 更新通道 | Android 独立发布（tag android-v*），与 Chrome 扩展互不影响 |\n| 安装提示 | 首次安装需允许「安装未知来源应用」；覆盖升级请使用官方包（同一发布证书） |\n\n> 本仓库只用于安装包下载与版本更新，不提供源码。"
 }
