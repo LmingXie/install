@@ -4,9 +4,9 @@
   "tag": "ext-v2.5.0",
   "publishedAt": "2026-12-30T03:42:26Z",
   "fileName": "XCockpit-2.5.0.zip",
-  "size": 2245780,
-  "sha256": "f7ac3db929cfaa35293a3678b450619dce74de7e5f03ffec29f9a40379f20280",
+  "size": 2245732,
+  "sha256": "180db4c1bde2c17369f75638abc3548f071346df1ab0e043d806226640f59439",
   "downloadUrl": "https://github.com/LmingXie/install/releases/download/ext-v2.5.0/XCockpit-2.5.0.zip",
   "releaseUrl": "https://github.com/LmingXie/install/releases/tag/ext-v2.5.0",
-  "notes": "## 更新内容\n\n- 优化：播报列表交互与市场持仓展示 [publish all]\n- 完善：全接口代理兼容与分流诊断 [publish all]\n- 修复：洞察文章跨来源重复推送\n- 优化：通知收起与市场体验升级 [publish all]\n- 优化：双端市场与订阅播报深色细节 [publish all]\n- 优化：汇率请求失败退避避免频繁重试 [publish all]\n- 新增：持仓统计 CNY 人民币换算 [publish all]\n- 优化：BTC 类资产数量与 APY 高精度展示 [publish all]\n- 优化：APY 居中、持仓统计折叠与持仓成本盈亏 [publish all]\n- 优化：APY 一览链图标、居中标题与六池清单 [publish all]\n- 修复：收益趋势按日期合并新旧历史点 [publish all]\n- 修复：Android 外观启动页与洞察深度文章采集 [publish all]\n- 重构：市场收益按当地日界快照差分统计 [publish all]\n- 优化：扩展通知到时收起并保留在通知中心 [publish extension]\n- 优化：双端细滚动条与订阅播报列表留白 [publish all]\n- 修复：深色模式对比色与扩展下载双开 [publish all]\n- 新增：双端外观设置与全局深色模式 [publish all]\n- 修正：统一收益轴与 Android 滑动通知定位 [publish all]\n- 修正：收益趋势每日差分与图表浮窗收起 [publish all]\n- 调整：收益趋势区间切换与六个月归档 [publish all]\n\n## 安装包\n\n| 项 | 值 |\n| --- | --- |\n| 版本 | 2.5.0 |\n| 文件 | XCockpit-2.5.0.zip |\n| SHA-256 | f7ac3db929cfaa35293a3678b450619dce74de7e5f03ffec29f9a40379f20280 |\n| 安装方式 | 解压后在 chrome://extensions 开启开发者模式，选择「加载已解压的扩展程序」 |\n| 更新通道 | 扩展独立发布（tag ext-v*），与 Android 版本互不影响 |\n\n> 本仓库只用于安装包下载与版本更新，不提供源码。"
+  "notes": "## 更新内容\n\n- 优化：市场页收益金额改为真实金额展示 [publish all]\n- 优化：播报列表交互与市场持仓展示 [publish all]\n- 完善：全接口代理兼容与分流诊断 [publish all]\n- 修复：洞察文章跨来源重复推送\n- 优化：通知收起与市场体验升级 [publish all]\n- 优化：双端市场与订阅播报深色细节 [publish all]\n- 优化：汇率请求失败退避避免频繁重试 [publish all]\n- 新增：持仓统计 CNY 人民币换算 [publish all]\n- 优化：BTC 类资产数量与 APY 高精度展示 [publish all]\n- 优化：APY 居中、持仓统计折叠与持仓成本盈亏 [publish all]\n- 优化：APY 一览链图标、居中标题与六池清单 [publish all]\n- 修复：收益趋势按日期合并新旧历史点 [publish all]\n- 修复：Android 外观启动页与洞察深度文章采集 [publish all]\n- 重构：市场收益按当地日界快照差分统计 [publish all]\n- 优化：扩展通知到时收起并保留在通知中心 [publish extension]\n- 优化：双端细滚动条与订阅播报列表留白 [publish all]\n- 修复：深色模式对比色与扩展下载双开 [publish all]\n- 新增：双端外观设置与全局深色模式 [publish all]\n- 修正：统一收益轴与 Android 滑动通知定位 [publish all]\n- 修正：收益趋势每日差分与图表浮窗收起 [publish all]\n\n## 安装包\n\n| 项 | 值 |\n| --- | --- |\n| 版本 | 2.5.0 |\n| 文件 | XCockpit-2.5.0.zip |\n| SHA-256 | 180db4c1bde2c17369f75638abc3548f071346df1ab0e043d806226640f59439 |\n| 安装方式 | 解压后在 chrome://extensions 开启开发者模式，选择「加载已解压的扩展程序」 |\n| 更新通道 | 扩展独立发布（tag ext-v*），与 Android 版本互不影响 |\n\n> 本仓库只用于安装包下载与版本更新，不提供源码。"
 }
