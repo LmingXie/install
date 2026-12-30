@@ -7,7 +7,7 @@ X Cockpit 安装包与版本更新说明（自动发布，请勿手改）。
 
 | 平台 | 最新版本 | 发布时间 | 安装包 | 更新说明 |
 | --- | --- | --- | --- | --- |
-| Android | 0.5.7 | 2026-12-30 | [CockpitX-0.5.7-release.apk](https://github.com/LmingXie/install/releases/download/android-v0.5.7/CockpitX-0.5.7-release.apk) | [说明](https://github.com/LmingXie/install/releases/tag/android-v0.5.7) |
+| Android | 0.5.8 | 2026-12-30 | [CockpitX-0.5.8-release.apk](https://github.com/LmingXie/install/releases/download/android-v0.5.8/CockpitX-0.5.8-release.apk) | [说明](https://github.com/LmingXie/install/releases/tag/android-v0.5.8) |
 | Chrome 扩展 | 2.5.0 | 2026-12-30 | [XCockpit-2.5.0.zip](https://github.com/LmingXie/install/releases/download/ext-v2.5.0/XCockpit-2.5.0.zip) | [说明](https://github.com/LmingXie/install/releases/tag/ext-v2.5.0) |
 
 > 本仓库只用于安装包下载与版本更新，不提供源码。各端独立发布，历史版本可在 Releases 按 tag 前缀筛选：`android-v*`、`ext-v*`、`win-v*`、`mac-v*`、`ios-v*`。
