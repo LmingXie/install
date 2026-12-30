@@ -1,12 +1,12 @@
 {
   "platform": "android",
-  "version": "0.5.8",
-  "tag": "android-v0.5.8",
-  "publishedAt": "2026-12-30T03:49:35Z",
-  "fileName": "CockpitX-0.5.8-release.apk",
-  "size": 55500052,
-  "sha256": "125acc1e2a10ea9d6c45c5c06ef5e25d29f11cea29fc6a65ee358ef11269baa8",
-  "downloadUrl": "https://github.com/LmingXie/install/releases/download/android-v0.5.8/CockpitX-0.5.8-release.apk",
-  "releaseUrl": "https://github.com/LmingXie/install/releases/tag/android-v0.5.8",
-  "notes": "## 更新内容\n\n- 优化：市场页收益金额改为真实金额展示 [publish all]\n- 优化：播报列表交互与市场持仓展示 [publish all]\n- 升级：CI 自动递增版本号 [skip ci]\n- 完善：全接口代理兼容与分流诊断 [publish all]\n- 重构：VMess 订阅与手动排序节点分流 [publish android]\n- 新增：Android 订阅节点导入与多选分流 [publish android]\n- 接入：Android :proxy 内核进程与 LOCAL_CORE 分流 [publish android]\n- 新增：proxy-core 契约与 PoC 核对 [publish android]\n- 修复：Android 浅色状态栏白底白字 [publish android]\n- 修复：洞察文章跨来源重复推送\n- 优化：通知收起与市场体验升级 [publish all]\n- 优化：双端市场与订阅播报深色细节 [publish all]\n\n## 安装包\n\n| 项 | 值 |\n| --- | --- |\n| 版本 | 0.5.8（versionCode 509） |\n| 文件 | CockpitX-0.5.8-release.apk |\n| SHA-256 | 125acc1e2a10ea9d6c45c5c06ef5e25d29f11cea29fc6a65ee358ef11269baa8 |\n| 最低系统 | Android 8.0（API 26） |\n| 更新通道 | Android 独立发布（tag android-v*），与 Chrome 扩展互不影响 |\n| 安装提示 | 首次安装需允许「安装未知来源应用」；覆盖升级请使用官方包（同一发布证书） |\n\n> 本仓库只用于安装包下载与版本更新，不提供源码。"
+  "version": "0.5.9",
+  "tag": "android-v0.5.9",
+  "publishedAt": "2026-12-30T05:27:39Z",
+  "fileName": "CockpitX-0.5.9-release.apk",
+  "size": 55503884,
+  "sha256": "2c02d566ace53850ca9d83b0ed68cca0ec9afcc8bd9b6be56a7c8920c3736cd9",
+  "downloadUrl": "https://github.com/LmingXie/install/releases/download/android-v0.5.9/CockpitX-0.5.9-release.apk",
+  "releaseUrl": "https://github.com/LmingXie/install/releases/tag/android-v0.5.9",
+  "notes": "## 更新内容\n\n- 修复：订阅节点合并与刷新、并发测速及状态栏对比色 [publish all]\n- 升级：CI 自动递增版本号 [skip ci]\n- 优化：市场页收益金额改为真实金额展示 [publish all]\n- 优化：播报列表交互与市场持仓展示 [publish all]\n- 完善：全接口代理兼容与分流诊断 [publish all]\n- 重构：VMess 订阅与手动排序节点分流 [publish android]\n- 新增：Android 订阅节点导入与多选分流 [publish android]\n- 接入：Android :proxy 内核进程与 LOCAL_CORE 分流 [publish android]\n- 新增：proxy-core 契约与 PoC 核对 [publish android]\n- 修复：Android 浅色状态栏白底白字 [publish android]\n- 修复：洞察文章跨来源重复推送\n- 优化：通知收起与市场体验升级 [publish all]\n\n## 安装包\n\n| 项 | 值 |\n| --- | --- |\n| 版本 | 0.5.9（versionCode 510） |\n| 文件 | CockpitX-0.5.9-release.apk |\n| SHA-256 | 2c02d566ace53850ca9d83b0ed68cca0ec9afcc8bd9b6be56a7c8920c3736cd9 |\n| 最低系统 | Android 8.0（API 26） |\n| 更新通道 | Android 独立发布（tag android-v*），与 Chrome 扩展互不影响 |\n| 安装提示 | 首次安装需允许「安装未知来源应用」；覆盖升级请使用官方包（同一发布证书） |\n\n> 本仓库只用于安装包下载与版本更新，不提供源码。"
 }
