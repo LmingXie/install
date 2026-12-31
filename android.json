@@ -1,12 +1,12 @@
 {
   "platform": "android",
-  "version": "0.6.9",
-  "tag": "android-v0.6.9",
-  "publishedAt": "2026-12-31T06:41:46Z",
-  "fileName": "CockpitX-0.6.9-release.apk",
-  "size": 38916852,
-  "sha256": "efd3d37aabecbc2c1fd7012623f7be1ed2124ba0e5f82247d51514a25d98b21b",
-  "downloadUrl": "https://github.com/LmingXie/install/releases/download/android-v0.6.9/CockpitX-0.6.9-release.apk",
-  "releaseUrl": "https://github.com/LmingXie/install/releases/tag/android-v0.6.9",
-  "notes": "## 更新内容\n\n- 调整 过滤付费内容与收益图交互并修复同步按钮 [publish all]\n- 升级：CI 自动递增版本号 [skip ci]\n- 精简 移除Android内核Tailscale插件库并记录核验 [publish android]\n- 调整 市场页收益明细弹窗与APY交互并外置Android音色资源 [publish all]\n- 新增：订阅播报手动同步最新一页、高级设置默认展开与设置菜单点击展开 [publish all]\n- 修复：收益折线按数量差计算、非负钳零与链式累计 [publish all]\n- 修复：日界收益卡片与折线一致、今日实时点与安卓多轮补采 [publish all]\n- 修复：市场AAVE日界收益统计与15分钟补采窗口 [publish all]\n- 修复：订阅吸顶栏阻尼动画与置顶按钮配色 [publish all]\n- 修复：订阅列表留白与返回顶部按钮稳定化 [publish all]\n- 修复：订阅列表滚动/通知刷新与AAVE后台请求恢复 [publish all]\n\n## 安装包\n\n| 项 | 值 |\n| --- | --- |\n| 版本 | 0.6.9（versionCode 610） |\n| 文件 | CockpitX-0.6.9-release.apk |\n| SHA-256 | efd3d37aabecbc2c1fd7012623f7be1ed2124ba0e5f82247d51514a25d98b21b |\n| 最低系统 | Android 8.0（API 26） |\n| 更新通道 | Android 独立发布（tag android-v*），与 Chrome 扩展互不影响 |\n| 安装提示 | 首次安装需允许「安装未知来源应用」；覆盖升级请使用官方包（同一发布证书） |\n\n> 本仓库只用于安装包下载与版本更新，不提供源码。"
+  "version": "0.6.10",
+  "tag": "android-v0.6.10",
+  "publishedAt": "2026-12-31T07:18:45Z",
+  "fileName": "CockpitX-0.6.10-release.apk",
+  "size": 38916880,
+  "sha256": "371ebc25c83a605bfa94c6b174bfed848474696509e07c2b4b4ccf86bc142f01",
+  "downloadUrl": "https://github.com/LmingXie/install/releases/download/android-v0.6.10/CockpitX-0.6.10-release.apk",
+  "releaseUrl": "https://github.com/LmingXie/install/releases/tag/android-v0.6.10",
+  "notes": "## 更新内容\n\n- 修复 WebView 返回闪屏并新增收益浮窗锁定提示 [publish all]\n- 升级：CI 自动递增版本号 [skip ci]\n- 调整 过滤付费内容与收益图交互并修复同步按钮 [publish all]\n- 精简 移除Android内核Tailscale插件库并记录核验 [publish android]\n- 调整 市场页收益明细弹窗与APY交互并外置Android音色资源 [publish all]\n- 新增：订阅播报手动同步最新一页、高级设置默认展开与设置菜单点击展开 [publish all]\n- 修复：收益折线按数量差计算、非负钳零与链式累计 [publish all]\n- 修复：日界收益卡片与折线一致、今日实时点与安卓多轮补采 [publish all]\n- 修复：市场AAVE日界收益统计与15分钟补采窗口 [publish all]\n- 修复：订阅吸顶栏阻尼动画与置顶按钮配色 [publish all]\n- 修复：订阅列表留白与返回顶部按钮稳定化 [publish all]\n\n## 安装包\n\n| 项 | 值 |\n| --- | --- |\n| 版本 | 0.6.10（versionCode 611） |\n| 文件 | CockpitX-0.6.10-release.apk |\n| SHA-256 | 371ebc25c83a605bfa94c6b174bfed848474696509e07c2b4b4ccf86bc142f01 |\n| 最低系统 | Android 8.0（API 26） |\n| 更新通道 | Android 独立发布（tag android-v*），与 Chrome 扩展互不影响 |\n| 安装提示 | 首次安装需允许「安装未知来源应用」；覆盖升级请使用官方包（同一发布证书） |\n\n> 本仓库只用于安装包下载与版本更新，不提供源码。"
 }
