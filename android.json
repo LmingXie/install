@@ -1,12 +1,12 @@
 {
   "platform": "android",
-  "version": "0.6.3",
-  "tag": "android-v0.6.3",
-  "publishedAt": "2026-12-31T03:34:41Z",
-  "fileName": "CockpitX-0.6.3-release.apk",
-  "size": 74915388,
-  "sha256": "a6213c87214c01666c5310ec925c039fc8ad5a841ad48230e64321ff473a676d",
-  "downloadUrl": "https://github.com/LmingXie/install/releases/download/android-v0.6.3/CockpitX-0.6.3-release.apk",
-  "releaseUrl": "https://github.com/LmingXie/install/releases/tag/android-v0.6.3",
-  "notes": "## 更新内容\n\n- 修复：市场AAVE日界收益统计与15分钟补采窗口 [publish all]\n- 升级：CI 自动递增版本号 [skip ci]\n- 修复：订阅吸顶栏阻尼动画与置顶按钮配色 [publish all]\n- 修复：订阅列表留白与返回顶部按钮稳定化 [publish all]\n- 修复：订阅列表滚动/通知刷新与AAVE后台请求恢复 [publish all]\n- 新增：内置 mili-tts 苏晴陆川林溪三音色 [publish all]\n- 改造：TTS 引擎适配与 Android 资源评估脚本 [publish all]\n- 修复：扩展与安卓播报句级高亮同步改造 [publish all]\n- 修复：安卓接口探测并发、本地配置文本导入与桥接线程池隔离 [publish android]\n- 修复：订阅规则命中节点组、浅色状态栏自绘色带 [publish android]\n- 修复：第三方请求头单测同毫秒时间戳竞态 [publish all]\n\n## 安装包\n\n| 项 | 值 |\n| --- | --- |\n| 版本 | 0.6.3（versionCode 604） |\n| 文件 | CockpitX-0.6.3-release.apk |\n| SHA-256 | a6213c87214c01666c5310ec925c039fc8ad5a841ad48230e64321ff473a676d |\n| 最低系统 | Android 8.0（API 26） |\n| 更新通道 | Android 独立发布（tag android-v*），与 Chrome 扩展互不影响 |\n| 安装提示 | 首次安装需允许「安装未知来源应用」；覆盖升级请使用官方包（同一发布证书） |\n\n> 本仓库只用于安装包下载与版本更新，不提供源码。"
+  "version": "0.6.4",
+  "tag": "android-v0.6.4",
+  "publishedAt": "2026-12-31T03:59:39Z",
+  "fileName": "CockpitX-0.6.4-release.apk",
+  "size": 74915616,
+  "sha256": "1039ab5d8423f412360466e74beee46e4b238103325c7d442ad50e9b9643efdf",
+  "downloadUrl": "https://github.com/LmingXie/install/releases/download/android-v0.6.4/CockpitX-0.6.4-release.apk",
+  "releaseUrl": "https://github.com/LmingXie/install/releases/tag/android-v0.6.4",
+  "notes": "## 更新内容\n\n- 修复：日界收益卡片与折线一致、今日实时点与安卓多轮补采 [publish all]\n- 升级：CI 自动递增版本号 [skip ci]\n- 修复：市场AAVE日界收益统计与15分钟补采窗口 [publish all]\n- 修复：订阅吸顶栏阻尼动画与置顶按钮配色 [publish all]\n- 修复：订阅列表留白与返回顶部按钮稳定化 [publish all]\n- 修复：订阅列表滚动/通知刷新与AAVE后台请求恢复 [publish all]\n- 新增：内置 mili-tts 苏晴陆川林溪三音色 [publish all]\n- 改造：TTS 引擎适配与 Android 资源评估脚本 [publish all]\n- 修复：扩展与安卓播报句级高亮同步改造 [publish all]\n- 修复：安卓接口探测并发、本地配置文本导入与桥接线程池隔离 [publish android]\n- 修复：订阅规则命中节点组、浅色状态栏自绘色带 [publish android]\n\n## 安装包\n\n| 项 | 值 |\n| --- | --- |\n| 版本 | 0.6.4（versionCode 605） |\n| 文件 | CockpitX-0.6.4-release.apk |\n| SHA-256 | 1039ab5d8423f412360466e74beee46e4b238103325c7d442ad50e9b9643efdf |\n| 最低系统 | Android 8.0（API 26） |\n| 更新通道 | Android 独立发布（tag android-v*），与 Chrome 扩展互不影响 |\n| 安装提示 | 首次安装需允许「安装未知来源应用」；覆盖升级请使用官方包（同一发布证书） |\n\n> 本仓库只用于安装包下载与版本更新，不提供源码。"
 }
